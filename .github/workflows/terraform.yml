@@ -145,7 +145,7 @@ jobs:
 
       - name: Terraform Apply
         run: |
-          terraform destroy \
+          terraform apply \
             -auto-approve \
             -no-color \
             tfplan
